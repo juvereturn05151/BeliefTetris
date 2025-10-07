@@ -1,0 +1,18 @@
+{
+  "_resourceType": "script",
+  "id": "c953a207-cd4e-4886-95ae-344899bfcb18",
+  "name": "MoveLeft",
+  "description": "If Button Held (Left)\n  Actor Move Relative → Actor: Self, X: -2, Y: 0",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_1",
+  "script": [
+    {
+      "command": "EVENT_GBVM_SCRIPT",
+      "args": {
+        "script": "Repeat While Button Held (Left)\n    Actor Move Relative → Actor: PlayerShip, X: -2, Y: 0\n    Idle (1 frame)\nEnd Repeat"
+      },
+      "id": "d09d28b5-8fa4-4143-adb5-69f5bc04afa6"
+    }
+  ]
+}
